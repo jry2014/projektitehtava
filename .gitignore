@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+GPSdata.csv
+/Juu 2026-11-25 07-51-54/
