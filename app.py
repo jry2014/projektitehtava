@@ -114,7 +114,6 @@ step_length = distance / len(steps)
 
 st.title("Harjoituksen yhteenveto")
 st.write("GPS-reitti ja kiihtyvyysdata samassa näkymässä.")
-st.subheader("Harjoituksen tunnusluvut")
 for column, label, value in zip(
     st.columns(5),
     (
@@ -133,11 +132,6 @@ for column, label, value in zip(
     ),
 ):
     column.metric(label, value)
-st.caption(f"Komponentti: {component} · näytteenottotaajuus {sample_rate:.1f} Hz")
-st.caption(
-    f"GPS-kesto {int(duration) // 60} min {int(duration) % 60} s · "
-    "yli 12 m/s pistevälit jätetään matkalaskusta pois"
-)
 
 left, right = st.columns(2)
 with left:
